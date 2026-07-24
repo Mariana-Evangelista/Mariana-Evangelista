@@ -10,8 +10,8 @@
 
 <p align="center">
 🎓 Computer Science at Centro Universitário Barão de Mauá <br>
-💻 Frontend Developer focused on responsive, accessible and user-friendly applications <br>
-🤎 Main stack: <strong>React, Next.js, TypeScript and Tailwind CSS</strong> <br>
+💻 Software Developer | React • Next.js • TS • Node <br>
+🤎 Building scalable, accessible & high-performance web solutions <br>
 🚀 Continuously improving and exploring new technologies
 </p>
 
