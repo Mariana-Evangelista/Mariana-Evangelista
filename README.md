@@ -9,7 +9,7 @@
 </div>
 
 <p align="center">
-🎓 Computer Science at Centro Universitário Barão de Mauá <br>
+🎓 Computer Science <br>
 💻 Software Developer | React • Next.js • TS • Node <br>
 🤎 Building scalable, accessible & high-performance web solutions <br>
 🚀 Continuously improving and exploring new technologies
