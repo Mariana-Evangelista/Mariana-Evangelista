@@ -1,11 +1,7 @@
 <div align="center">
   <h2>Hello, I'm Mariana Evangelista! 💬</h2>
-  <img 
-    alt="MaryImg" 
-    height="250px" 
-    style="border-radius:300px" 
-    src="https://i.ibb.co/MZDXJFq/download20220902131354-removebg.png"
-  >
+  <img height="250px" style="border-radius:300px"  alt="Avatar" src="https://github.com/user-attachments/assets/5fc04efd-7345-424b-829d-75549ae8f7f9" />
+
 </div>
 
 <p align="center">
