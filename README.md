@@ -49,13 +49,6 @@ I'm also a two-time hackathon champion in social-impact projects focused on sust
 
 Also work with HTML, CSS, JavaScript, Socket.IO, Sanity, Playwright, and GitHub Actions.
 
-## GitHub statistics
-
-<div align="center">
-<img height="155" alt="Mariana's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Mariana-Evangelista&show_icons=false&hide_border=true&bg_color=011826&title_color=BF8E34&text_color=FFFFFF" />
-  <img height="155" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mariana-Evangelista&layout=compact&hide_border=true&bg_color=011826&title_color=BF8E34&text_color=FFFFFF" />
-</div>
-
 ## Approach
 
 I start with the audience, the brand, and the goal. Then I shape a clear interface and build with accessibility, performance, and SEO in mind. I test the experience across screen sizes and refine the details.
