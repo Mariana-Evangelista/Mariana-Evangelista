@@ -10,7 +10,7 @@
   
 
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mevangelista.com-20818C?style=for-the-badge&logo=astro&logoColor=white)](https://mevangelista.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mevangelista.com-20818C?style=for-the-badge&logo=astro&logoColor=white)](https://mevangelista.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-011826?style=for-the-badge&logo=linkedin&logoColor=BF8E34)](https://www.linkedin.com/in/mariananascimentoevangelista/)
 [![Instagram](https://img.shields.io/badge/Instagram-@mevangelista.dev-011826?style=for-the-badge&logo=instagram&logoColor=BF8E34)](https://www.instagram.com/mevangelista.dev/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-208C4F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marianadonascimentoevangelista@gmail.com)
@@ -53,4 +53,4 @@ Also work with HTML, CSS, JavaScript, Socket.IO, Sanity, Playwright, and GitHub 
 
 I start with the audience, the brand, and the goal. Then I shape a clear interface and build with accessibility, performance, and SEO in mind. I test the experience across screen sizes and refine the details.
 
-For project inquiries, [send me an email](mailto:marianadonascimentoevangelista@gmail.com) or visit my [portfolio](https://mevangelista.com).
+For project inquiries, [send me an email](mailto:marianadonascimentoevangelista@gmail.com) or visit my [portfolio](https://mevangelista.com/).
